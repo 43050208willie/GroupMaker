@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.Form1.resources
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.csproj.GenerateResource.cache
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.AssemblyInfo.cs
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\GroupMaker\bin\Debug\net9.0-windows\GroupMaker.exe
+C:\Users\user\Desktop\GroupMaker\bin\Debug\net9.0-windows\GroupMaker.deps.json
+C:\Users\user\Desktop\GroupMaker\bin\Debug\net9.0-windows\GroupMaker.runtimeconfig.json
+C:\Users\user\Desktop\GroupMaker\bin\Debug\net9.0-windows\GroupMaker.dll
+C:\Users\user\Desktop\GroupMaker\bin\Debug\net9.0-windows\GroupMaker.pdb
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.dll
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\refint\GroupMaker.dll
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.pdb
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.genruntimeconfig.cache
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\ref\GroupMaker.dll
+C:\Users\user\Desktop\GroupMaker\obj\Debug\net9.0-windows\GroupMaker.sourcelink.json

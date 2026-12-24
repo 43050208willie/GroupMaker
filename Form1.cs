@@ -53,9 +53,15 @@ namespace GroupMaker
             {
                 listBox1.Items.Clear();
                 listBox1.Items.Add("每組人數請輸入大於 0 的數字");
+
                 return;
             }
-
+            if (groupSize > total)                          // 如果每組人數大於全班總人數
+            {
+                listBox1.Items.Clear();                    // 清空列表
+                listBox1.Items.Add("每組人數不能大於全班人數！"); // 提示使用者
+                return;                                     // 結束事件，不往下執行
+            }
             // 1. 先用 for 迴圈與 Random 洗牌（打亂 seats 陣列）
             for (int i = total - 1; i > 0; i--)             // 從最後一格往前跑
             {
