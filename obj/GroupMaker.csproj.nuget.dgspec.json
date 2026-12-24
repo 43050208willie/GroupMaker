@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\user\\Desktop\\GroupMaker\\GroupMaker.csproj": {}
+    "C:\\Users\\user\\Desktop\\1\\GroupMaker.csproj": {}
   },
   "projects": {
-    "C:\\Users\\user\\Desktop\\GroupMaker\\GroupMaker.csproj": {
+    "C:\\Users\\user\\Desktop\\1\\GroupMaker.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\user\\Desktop\\GroupMaker\\GroupMaker.csproj",
+        "projectUniqueName": "C:\\Users\\user\\Desktop\\1\\GroupMaker.csproj",
         "projectName": "GroupMaker",
-        "projectPath": "C:\\Users\\user\\Desktop\\GroupMaker\\GroupMaker.csproj",
+        "projectPath": "C:\\Users\\user\\Desktop\\1\\GroupMaker.csproj",
         "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\user\\Desktop\\GroupMaker\\obj\\",
+        "outputPath": "C:\\Users\\user\\Desktop\\1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GroupMaker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5ee86b2b7fb9c45d5e591a30b4a826be620d9de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c26d7a7c878a11d0d389fb4c3a7ddce2e514d5a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("GroupMaker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GroupMaker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

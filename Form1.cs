@@ -20,22 +20,37 @@ namespace GroupMaker
         private void button1_Click(object sender, EventArgs e)
         {
 
-            int n = int.Parse(textBox1.Text);       // 把 textbox1 的文字轉成整數，存進變數 n
-
-            seats = new int[n];                     // 建立長度為 n 的整數陣列
-
-            for (int i = 0; i < n; i++)             // 用 for 迴圈跑索引 0 到 n-1
+           
+            int n;                                                  // 先宣告整數變數 n
+            if (!int.TryParse(textBox1.Text, out n))                // 試著轉換；如果失敗（不是數字或數字太大）
             {
-                seats[i] = i + 1;                   // 第 i 格放入座號 1 到 n
+                listBox1.Items.Clear();                             // 清空列表
+                listBox1.Items.Add("請輸入合理的整數（不要太大）！"); // 提示使用者
+                return;                                             // 直接結束，不往下執行
             }
 
-            listBox1.Items.Clear();                // 先清空 lstResult 裡原本的項目
-
-            for (int i = 0; i < seats.Length; i++)  // 用 for 迴圈走訪陣列裡的每一個座號
+            if (n <= 0 || n > 1000)                                 // 順便限制一下人數範圍（1～1000 人）
             {
-                listBox1.Items.Add(seats[i] + " 號"); // 把座號加上「 號」加入 lstResult
+                listBox1.Items.Clear();
+                listBox1.Items.Add("全班人數請輸入 1 到 1000 之間！");
+                return;
+            }
+
+            seats = new int[n];                                     // 建立長度為 n 的整數陣列
+
+            for (int i = 0; i < n; i++)                             // 用 for 迴圈跑索引 0 到 n-1
+            {
+                seats[i] = i + 1;                                   // 第 i 格放入座號 1 到 n
+            }
+
+            listBox1.Items.Clear();                                 // 先清空 listBox1 裡原本的項目
+
+            for (int i = 0; i < seats.Length; i++)                  // 用 for 迴圈走訪陣列裡的每一個座號
+            {
+                listBox1.Items.Add(seats[i] + " 號");               // 把座號加上「 號」加入 listBox1
             }
         }
+        
 
         private void button2_Click(object sender, EventArgs e)
         {
@@ -132,7 +147,14 @@ namespace GroupMaker
 
                 for (int k = 0; k < sizes[g]; k++)          // 依照這一組該有幾個人，印出排好序的座號
                 {
-                    listBox1.Items.Add("  " + seats[index] + " 號"); // 縮排顯示座號
+                    if (k == 0)                             // 如果是這一組的第 1 個人（索引為 0）
+                    {
+                        listBox1.Items.Add("  " + seats[index] + " 號（組長）"); // 後面加上「（組長）」
+                    }
+                    else                                    // 其他組員
+                    {
+                        listBox1.Items.Add("  " + seats[index] + " 號");         // 正常顯示座號
+                    }
                     index++;                                // 換下一個座號
                 }
             }

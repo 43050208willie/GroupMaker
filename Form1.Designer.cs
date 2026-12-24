@@ -141,7 +141,7 @@
             Controls.Add(button1);
             Controls.Add(textBox1);
             Name = "Form1";
-            Text = "Form1";
+            Text = "43050208李冠威";
             Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
